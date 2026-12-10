@@ -38,4 +38,4 @@ server-side contact handling, and downloadable CV versions.
 ## Contact
 
 [Portfolio](https://resume.mkfox.tech) ·
-[Telegram](https://t.me/M1g3L14Ka)
+[Telegram](https://t.me/meyvren)
